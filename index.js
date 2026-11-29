@@ -11,6 +11,17 @@ app.get("/", (req, res) => {
     `);
 });
 
+app.get("/products", (req, res) => {
+    res.send(`
+        <h1>Sample Products</h1>
+        <ul>
+            <li>Campus T-Shirt</li>
+            <li>Notebook</li>
+            <li>Water Bottle</li>
+        </ul>
+    `);
+});
+
 app.listen(PORT, () => {
     console.log("Shop at http://localhost:" + PORT);
 });
